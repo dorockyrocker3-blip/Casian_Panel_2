@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Casian_Panel_2/static/css/main.bce14e8c.css",
-    "main.js": "/Casian_Panel_2/static/js/main.8f491ee2.js",
+    "main.js": "/Casian_Panel_2/static/js/main.8eaf62e3.js",
     "index.html": "/Casian_Panel_2/index.html",
     "main.bce14e8c.css.map": "/Casian_Panel_2/static/css/main.bce14e8c.css.map",
-    "main.8f491ee2.js.map": "/Casian_Panel_2/static/js/main.8f491ee2.js.map"
+    "main.8eaf62e3.js.map": "/Casian_Panel_2/static/js/main.8eaf62e3.js.map"
   },
   "entrypoints": [
     "static/css/main.bce14e8c.css",
-    "static/js/main.8f491ee2.js"
+    "static/js/main.8eaf62e3.js"
   ]
 }
